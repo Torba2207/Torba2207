@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Oleksandr Nychyporchuk</h1>
 <h3 align="center">Bachelor in Computer Engineering | Full-Stack Developer | AI & Automation Enthusiast</h3>
 
-- Recently finished [Notepad-Speech-To-Text](https://github.com/Midax2/Notepad-Speech-To-Text) and [MBTI Social Service](https://github.com/Torba2207/MBTI-Social-Service)
+- Recently finished [IoT-in-ServiceMesh](https://github.com/Torba2207/IoT-in-ServiceMesh)
 
 - 🌱 I’m currently learning **Kubernetes**
 
