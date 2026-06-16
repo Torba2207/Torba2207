@@ -7,7 +7,7 @@
 
 - :triangular_ruler: I'm currently working on [The-effect-of-service-mesh-on-microservice-application-performance](https://github.com/Torba2207/The-effect-of-service-mesh-on-microservice-application-performance)
 
-- 💬 Ask me about **React, AI/ML**
+- 💬 Ask me about **Kubernetes, Ansible, Docker**
 
 - 📫 How to reach me **alexnychyporchuk@gmail.com**
 
