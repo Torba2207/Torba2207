@@ -3,8 +3,6 @@
 
 - Recently finished [IoT-in-ServiceMesh](https://github.com/Torba2207/IoT-in-ServiceMesh)
 
-- 🌱 I’m currently learning **Kubernetes**
-
 - :triangular_ruler: I'm currently working on [The-effect-of-service-mesh-on-microservice-application-performance](https://github.com/Torba2207/The-effect-of-service-mesh-on-microservice-application-performance)
 
 - 💬 Ask me about **Kubernetes, Ansible, Docker**
