@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Oleksandr Nychyporchuk</h1>
 <h3 align="center">Bachelor in Computer Engineering | Full-Stack Developer | AI & Automation Enthusiast</h3>
 
-- Recently finished [IoT-in-ServiceMesh](https://github.com/Torba2207/IoT-in-ServiceMesh)
+- Recently finished [IoT-in-ServiceMesh](https://github.com/Torba2207/IoT-in-ServiceMesh) [webhook-delivery-platform](https://github.com/Torba2207/webhook-delivery-platform)
 
 - :triangular_ruler: I'm currently working on [The-effect-of-service-mesh-on-microservice-application-performance](https://github.com/Torba2207/The-effect-of-service-mesh-on-microservice-application-performance)
 
